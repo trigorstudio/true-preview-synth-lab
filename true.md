@@ -16,6 +16,8 @@ Synthétiseur et boîte à rythmes communautaire Web Audio, jouable en direct. C
 - **Drogues / alcool** : non
 - **Jeux d'argent** : non
 - **Discrimination / haine** : non
+- **Langue du créateur** : français
+- **Exemple de suggestion** : enregistrer et partager mon morceau
 
 ## Priorités primordiales
 
