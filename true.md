@@ -19,9 +19,15 @@ Synthétiseur et boîte à rythmes communautaire Web Audio, jouable en direct. C
 - **Langue du créateur** : français
 - **Exemple de suggestion** : enregistrer et partager mon morceau
 
+## Médias
+
+- **Contributions** : instruments
+- **Images** : non
+
 ## Priorités primordiales
 
-- Enrichir data.json : instruments (id, name, kind, color, frequency, decay, wave) et presets (id, name, tempo, effects, patterns). Les kinds existants sont kick, snare, hat et tone. Les nouvelles synthèses ou nouveaux effets nécessitent aussi leur implémentation dans app.js et l’interface. Pas d’audio avant interaction. Limiter les niveaux et préserver le compresseur et le contrôle de volume.
+- Une demande de quelques mots suffit (« un violon ») : TRUE choisit le nom, la couleur et les réglages du son. Le visiteur n’a aucun détail technique à fournir, et son absence n’est jamais un motif de refus.
+- Modifications directes du code : enrichir data.json, instruments (id, name, kind, color, frequency, decay, wave) et presets (id, name, tempo, effects, patterns). Les kinds existants sont kick, snare, hat et tone. Les nouvelles synthèses ou nouveaux effets nécessitent aussi leur implémentation dans app.js et l’interface. Pas d’audio avant interaction. Limiter les niveaux et préserver le compresseur et le contrôle de volume.
 - Projet autonome, HTML/CSS/JS vanilla, sans dépendance npm. Préserver les fonctions jouables et l’accessibilité clavier/mobile.
 - Le bouton officiel « Contribuer avec TRUE Protocol » reste unique et visible ; conserver connect.js depuis https://true-protocol.vercel.app et le dépôt https://github.com/trigorstudio/true-preview-synth-lab.
 - Les contributions passent par GitHub. TRUE tente de fusionner automatiquement les contributions approuvées en voie verte ; les autres pull requests ouvertes restent en attente de relecture. Aucun faux bouton ni publication locale présentée comme communautaire.
