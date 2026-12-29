@@ -1,0 +1,19 @@
+{
+  "name": "Violon",
+  "createdAt": "2026-12-29T13:07:49.283Z",
+  "instrument": {
+    "name": "Violon",
+    "kind": "tone",
+    "color": "#c96f2e",
+    "decay": 0.9,
+    "wave": "sawtooth",
+    "frequency": 392,
+    "attack": 0.12,
+    "vibrato": 18
+  },
+  "description": "Instrument jouable au clavier : Violon. Son riche, proche d’une corde ou d’un cuivre, autour de 392 Hz, notes de 0.9 s.",
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "un violon",
+  "supersedes": []
+}
